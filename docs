@@ -5,3 +5,79 @@ The Student Performance Tracker is a Python-based application designed to organi
 II. Problem Statement
 Managing student records and academic grades can become difficult when information is stored and organized manually. Finding specific student records and reviewing their performance across different subjects may also take time. The Student Performance Tracker aims to address this by providing an organized system where users can easily view, search, and manage student information and subject grades.
 
+III. Target Users
+The primary target users of the Student Performance Tracker are teachers and school personnel who need an organized and convenient way to access, manage, and monitor student records and academic performance.
+
+IV. Proposed Features
+1. View Student Records – Allows users to display all student records, including their names, IDs, sections, and subject grades.
+2. Search Student Records – Allows users to find a specific student using their ID or name.
+3. Add Student Records – Allows users to add new student information and subject grades.
+4. Edit Student Records – Allows users to update existing student information and grades.
+5. Delete Student Records – Allows users to remove a student record from the system.
+6. View Grade Summary – Allows users to view a student's average grade across the available subjects.
+
+V. Data Fields
+
+Data Field
+Description
+Purpose in the Application
+
+id
+Unique student identification number
+Identifies and searches for student records.
+
+name
+Student's full name
+Displays and searches for students.
+
+section
+Student's assigned section
+Organizes and filters student records.
+
+subjects
+Contains the student's subject grades
+Displays grades and calculates grade summaries.
+
+Math2
+Mathematics 2 grade
+Displays the student's Math2 grade.
+
+Math3
+Mathematics 3 grade
+Displays the student's Math3 grade.
+
+Biology1
+Biology 1 grade
+Displays the student's Biology1 grade.
+
+Chem1
+Chemistry 1 grade
+Displays the student's Chem1 grade.
+
+Physics1
+Physics 1 grade
+Displays the student's Physics1 grade.
+
+Computer Science2
+Computer Science 2 grade
+Displays the student's Computer Science2 grade.
+
+PEHM2
+PEHM 2 grade
+Displays the student's PEHM2 grade.
+
+VE2
+VE 2 grade
+Displays the student's VE2 grade.
+
+Social Science2
+Social Science 2 grade
+Displays the student's Social Science2 grade.
+
+English2
+English 2 grade
+Displays the student's English2 grade.
+
+Filipino2
+Filipino 2 grade
+Displays the student's Filipino2 grade.
