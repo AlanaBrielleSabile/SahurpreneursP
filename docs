@@ -1,4 +1,5 @@
-Student Performance Tracker
+~~~~~~~~~~~~~ Student Performance Tracker ~~~~~~~~~~~~~
+
 I. Brief Project Description
 The Student Performance Tracker is a Python-based application designed to organize and manage student records and academic performance. Using the provided students.json dataset, the application will allow users to view student information, search for specific records, and access subject grades. It aims to make student record management more organized, convenient, and efficient.
 
@@ -81,3 +82,66 @@ Displays the student's English2 grade.
 Filipino2
 Filipino 2 grade
 Displays the student's Filipino2 grade.
+
+VI. Sample Wireframe
+
+1. Program Flow (User Interaction):
+
+Start Program (Load students.json) 
+
+→ Display Main Menu (Options 1–7)
+
+Option 1 (View): Displays all stored student IDs, names, sections, and 11 subject grades 
+
+→ Return to Main Menu
+
+Option 2 (Search): Prompt for ID or Name 
+
+→ Filter matching records 
+
+→ Display details 
+
+→ Return to Main Menu
+
+Option 3 (Add): Prompt for unique ID, Name, Section, and 11 grades 
+
+→ Validate inputs 
+
+→ Save to students.json 
+
+→ Return to Main Menu
+
+Option 4 (Edit): Prompt for Student ID 
+
+→ Update Name, Section, or Grades 
+
+→ Save to students.json 
+
+→ Return to Main Menu
+
+Option 5 (Delete): Prompt for Student ID 
+
+→ Confirm deletion (y/n) 
+
+→ Remove and save to students.json 
+
+→ Return to Main Menu
+
+Option 6 (Grade Summary): Compute general average across all 11 subjects 
+
+→ Display summary & visual chart 
+
+→ Return to Main Menu
+
+2. Expected Visual Output (Q3 Data Visualization Plan):
+After computing each student's subject grades and general average, the program will generate a bar chart comparing a student's grades across all 11 subjects (with a horizontal dashed line showing their overall general average) or comparing class averages per subject. (Draw a simple labeled box-and-bar sketch in Google Slides or on paper and insert the image here.)
+
+
+VII. Task Schedule and Assigned Team Members
+Milestone / Phase	Task Description	Assigned Member(s)	Target Timeline
+Milestone 1	Fork repository, finalize proposal draft, draw wireframe, and set up students.json schema	[Member 1 & All Members]	Q2 Week 7–8
+Milestone 2	Implement core Read/Search functions (view_students, search_student) and JSON file loading	[Member 1]	Q3 Week 1–2
+Milestone 3	Implement Create, Update, and Delete (add_student, edit_student, delete_student) with input validation	[Member 2]	Q3 Week 3–4
+Milestone 4	Build descriptive statistics (grade_summary) and bar graph visualization (Matplotlib)	[Member 3]	Q3 Week 5–6
+Milestone 5	Full system testing, bug fixes, documentation updates, and final presentation
+
