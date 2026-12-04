@@ -1,1 +1,7 @@
+Student Performance Tracker
+I. Brief Project Description
+The Student Performance Tracker is a Python-based application designed to organize and manage student records and academic performance. Using the provided students.json dataset, the application will allow users to view student information, search for specific records, and access subject grades. It aims to make student record management more organized, convenient, and efficient.
+
+II. Problem Statement
+Managing student records and academic grades can become difficult when information is stored and organized manually. Finding specific student records and reviewing their performance across different subjects may also take time. The Student Performance Tracker aims to address this by providing an organized system where users can easily view, search, and manage student information and subject grades.
 
